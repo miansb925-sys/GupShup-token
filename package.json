@@ -1,0 +1,8 @@
+{
+  "name": "gupshup-token",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "livekit-server-sdk": "^2.15.0"
+  }
+}
